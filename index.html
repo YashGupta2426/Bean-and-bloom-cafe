@@ -164,63 +164,116 @@
 
         /* Menu Section */
         .menu {
-            padding: 5rem 2rem;
-            background: var(--bg-white);
+            padding: 5rem 0;
+            background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-white) 100%);
         }
-
+        
         .menu-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-            gap: 3rem;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
             margin-top: 3rem;
         }
-
+        
         .menu-category {
-            background: var(--bg-light);
-            padding: 2.5rem;
+            background: white;
             border-radius: 15px;
+            padding: 2rem;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 2px solid var(--secondary-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-
+        
+        .menu-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
         .menu-category h3 {
             color: var(--primary-color);
-            font-size: 1.8rem;
-            margin-bottom: 2rem;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
             text-align: center;
-            border-bottom: 2px solid var(--secondary-color);
-            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
-
-        .menu-category ul {
-            list-style: none;
-            padding: 0;
-        }
-
-        .menu-category li {
+        
+        .menu-item {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 1rem 0;
-            border-bottom: 1px solid rgba(107, 68, 35, 0.1);
-            font-size: 1.1rem;
-            color: var(--text-dark);
-            transition: all 0.3s ease;
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed var(--secondary-color);
+            transition: background 0.3s ease;
         }
-
+        
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        
+        .menu-item:hover {
+            background: var(--bg-light);
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+            margin: 0 -0.5rem;
+            border-radius: 8px;
+        }
+        
+        .menu-item-name {
+            font-size: 1rem;
+            color: var(--text-dark);
+            font-weight: 500;
+            flex: 1;
+        }
+        
+        .menu-item-price {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-left: 1rem;
+            padding: 0.3rem 0.8rem;
+            background: var(--secondary-color);
+            border-radius: 20px;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        
+        .menu-category ul {
+            list-style: none;
+        }
+        
+        .menu-category li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed var(--secondary-color);
+            transition: background 0.3s ease;
+        }
+        
         .menu-category li:last-child {
             border-bottom: none;
         }
-
+        
         .menu-category li:hover {
-            color: var(--primary-color);
-            transform: translateX(5px);
-            font-weight: 500;
+            background: var(--bg-light);
+            padding-left: 0.5rem;
+            padding-right: 0.5rem;
+            margin: 0 -0.5rem;
+            border-radius: 8px;
         }
-
-        .menu-category span {
-            font-weight: bold;
-            color: var(--accent-color);
-            font-size: 1.2rem;
+        
+        .menu-category li span {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-left: 1rem;
+            padding: 0.3rem 0.8rem;
+            background: var(--secondary-color);
+            border-radius: 20px;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
         }
 
         /* Features Section */
@@ -505,7 +558,7 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>Welcome to Bloom Cafe, your neighborhood sanctuary in the heart of Mankhurd, Mumbai. With our perfect 5.0-star rating, we're proud to serve exceptional coffee and create memorable experiences for every guest who walks through our doors.</p>
-                    <p>Located at Ground Floor, Pearl Residency, Shop No 12, opposite Sai Mandir Lane in East Mankhurd, our cafe is designed to be your perfect escape - whether you're catching up with friends, finding focus for work, or simply enjoying a moment of tranquility.</p>
+                    <p>Located at Shop 4, Bldg no 5, Matruchaya C.H.S, opposite Universal school, Gulshan Baug, Chembur West, Tilak Nagar, Chembur, Mumbai, Maharashtra 400089, our cafe is designed to be your perfect escape - whether you're catching up with friends, finding focus for work, or simply enjoying a moment of tranquility.</p>
                     <p>Our customers love us! As one recent review says: "Absolutely loved this café! The cappuccino was perfect and the ambience is so cozy." We're committed to maintaining this excellence in every cup we serve and every interaction we have.</p>
                     <p>From our signature espresso drinks to our carefully curated menu, everything is crafted with passion and attention to detail. We believe that great coffee brings people together, and we're honored to be part of the Mankhurd community.</p>
                 </div>
@@ -942,7 +995,10 @@
                         <div class="contact-icon">📍</div>
                         <div>
                             <h3>Address</h3>
-                            <p>Ground Floor, Pearl Residency, Shop No 12, opposite Sai Mandir Lane, East Mankhurd, Mumbai</p>
+                            <p>Shop 4, Bldg no 5, Matruchaya C.H.S<br>
+                            opposite Universal school, Gulshan Baug<br>
+                            Chembur West, Tilak Nagar, Chembur<br>
+                            Mumbai, Maharashtra 400089</p>
                         </div>
                     </div>
                     <div class="contact-item">
